@@ -19,7 +19,7 @@ Technologies à venir :
 * NGINX Reverse Proxy
 * Si export vers des ordinateurs plus puissants, création d'une version ZMQ de l'unité de contrôle et du gestionnaire de carte, associée des bases de type ArangoDB - pour la scalabiltié et une volonté de dockerisation
 * Si dockerisation ou passage en cloud, RedHat OpenShift et Docker
-* Si matériel plus puissant, bascule vers gStreamer avec une recompilation d'Olympe (et passage du format WebSocket à un format WebRTC, Dash-MPEG ou RTP avec du transcoding, voir Live555 ou NGINX Media-Based)
+* Si matériel plus puissant, bascule vers gStreamer avec une recompilation d'Olympe (et passage du format WebSocket à un format WebRTC + Protocle ICE, Dash-MPEG ou RTP avec du transcoding, voir Live555 ou NGINX Media-Based)
 
 ## Mode d'emploi 
 
