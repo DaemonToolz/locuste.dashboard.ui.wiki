@@ -5,6 +5,22 @@ Initialement, ce projet a été développé et a été intégré sur une carte R
 
 La centralisation permet de contrôler 1 à 4 drones de type PARROT / ANAFI (lien du SDK dans le readme.md) à partir d'une carte Raspberry Pi, voire d'un PC.
 
+Les technologies associées sont : 
+* RPC (migration vers gRPC prévue) et SocketIO
+* Cartographie OSM (cartes locales)
+* FFMPEG (devait être remplacé par gStreamer, mais cela aurait nécessité une recompilation d'OpenCV et de OLYMPE)
+
+Etapes à venir : 
+* Consolidation du code - passer les chemins d'accès en variables du appConfig.json
+* Consolidation de la partie Automate après tests en conditions réelles (hors partie Gestionnaire de vol pour des raisons légales et pratiques)
+* Correction de la partie Automate pour automatiser l'intégration de multiples drones (l'adresse 192.168.42.1 est commune à tous les drones ANAFI)
+
+Technologies à venir : 
+* NGINX Reverse Proxy
+* Si export vers des ordinateurs plus puissants, création d'une version ZMQ de l'unité de contrôle et du gestionnaire de carte, associée des bases de type ArangoDB - pour la scalabiltié et une volonté de dockerisation
+* Si dockerisation ou passage en cloud, RedHat OpenShift et Docker
+* Si matériel plus puissant, bascule vers gStreamer avec une recompilation d'Olympe (et passage du format WebSocket à un format WebRTC, Dash-MPEG ou RTP avec du transcoding, voir Live555 ou NGINX Media-Based)
+
 ## Mode d'emploi 
 
 ### Indicateurs et icônes
