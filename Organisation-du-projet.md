@@ -9,3 +9,6 @@ Les projets liés sont :
 * Automates Python connectés aux drones : https://github.com/DaemonToolz/locuste.drone.automata
 * Unité de contrôle : https://github.com/DaemonToolz/locuste.service.brain 
 * Module de calcul des chemins : https://github.com/DaemonToolz/locuste.service.osm
+
+Un projet / outil permettant la connexion, visualisation et débuggage :
+https://github.com/DaemonToolz/locuste.system.connector
