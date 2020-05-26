@@ -36,11 +36,17 @@ TBD
 
 ![welcome](https://user-images.githubusercontent.com/6602774/82319729-667ef680-99d2-11ea-9565-fa509c285cb5.PNG)
 ![welcome-preview-details](https://user-images.githubusercontent.com/6602774/82319732-67178d00-99d2-11ea-95cb-5a702b9e8bde.PNG)
+![SimulationMode](https://user-images.githubusercontent.com/6602774/82910530-060c2e00-9f6b-11ea-9747-e4247d55c7dd.PNG)
 ![welcome-preview-map](https://user-images.githubusercontent.com/6602774/82319733-67b02380-99d2-11ea-87dd-6e9a2c30e481.PNG)
 ![welcome-monitor-path](https://user-images.githubusercontent.com/6602774/82319731-67178d00-99d2-11ea-8b00-16ec6fb378e4.PNG)
 ![welcome-monitor-automata](https://user-images.githubusercontent.com/6602774/82323460-5ec25080-99d8-11ea-9c55-ff1d85aeac3c.PNG)
 ![city-map](https://user-images.githubusercontent.com/6602774/82319734-67b02380-99d2-11ea-9fad-856dc950efdf.PNG)
 ![drone-ctrl](https://user-images.githubusercontent.com/6602774/82319737-6848ba00-99d2-11ea-83a8-5776d83fe5fd.PNG)
+![Params](https://user-images.githubusercontent.com/6602774/82910537-073d5b00-9f6b-11ea-8011-575824ac3567.PNG)
+![ParamsAdv](https://user-images.githubusercontent.com/6602774/82910527-05739780-9f6b-11ea-829e-217bf854f4dd.PNG)
 ![tutorial](https://user-images.githubusercontent.com/6602774/82319727-65e66000-99d2-11ea-8f60-fd75fd65c773.PNG)
 ![identify](https://user-images.githubusercontent.com/6602774/82319738-6848ba00-99d2-11ea-8e1a-cef905973fec.PNG)
-
+![HelpMe_1](https://user-images.githubusercontent.com/6602774/82910532-06a4c480-9f6b-11ea-9006-ee3682734b9f.PNG)
+![HelpMe_2](https://user-images.githubusercontent.com/6602774/82910533-06a4c480-9f6b-11ea-94be-c5df2b618a60.PNG)
+![HelpMe_3](https://user-images.githubusercontent.com/6602774/82910534-06a4c480-9f6b-11ea-8cc7-520a0a315820.PNG)
+![HelpMe_4](https://user-images.githubusercontent.com/6602774/82910535-073d5b00-9f6b-11ea-9700-bd171d14c148.PNG)
