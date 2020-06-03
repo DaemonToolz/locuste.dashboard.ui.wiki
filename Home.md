@@ -23,6 +23,9 @@ Technologies à venir :
 
 ## Mode d'emploi 
 
+### Installation et mise à jour
+Voir [Outil de déploiement](https://github.com/DaemonToolz/locuste.dashboard.deploy/wiki)
+
 ### Indicateurs et icônes
 TBD
 
