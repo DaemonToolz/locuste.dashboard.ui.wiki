@@ -26,12 +26,14 @@ Technologies à venir :
 ### Installation et mise à jour
 Voir [Outil de déploiement](https://github.com/DaemonToolz/locuste.dashboard.deploy/wiki)
 
+### Diagnostiques
+Voir [Outil de diagnostique](https://github.com/DaemonToolz/locuste.diagnostic.console/wiki)
+
 ### Indicateurs et icônes
 TBD
 
 ### Lancement du projet intégral
 TBD
-
 
 ***
 
