@@ -34,6 +34,9 @@ TBD
 ### Lancement du projet intégral
 TBD
 
+### Application mobile / tablette 
+voir [Application mobile](https://github.com/DaemonToolz/locuste.dashboard.mobile/wiki)
+
 ***
 
 ## Captures d'écran
