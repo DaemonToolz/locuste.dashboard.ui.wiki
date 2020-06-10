@@ -13,3 +13,7 @@ Les projets liés sont :
 
 Un projet / outil permettant la connexion, visualisation et débuggage :
 https://github.com/DaemonToolz/locuste.system.connector
+
+Schéma d'interaction interne de l'écosystème
+
+![Whole ecosystem](https://user-images.githubusercontent.com/6602774/84289939-6098b300-ab43-11ea-86cf-7332e191b2f4.png)
