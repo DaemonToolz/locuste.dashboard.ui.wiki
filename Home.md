@@ -1,6 +1,6 @@
 # Wiki du Projet Locuste 
 
-<img width="2629" alt="locuste-web-banner" src="https://user-images.githubusercontent.com/6602774/84284573-ab62fc80-ab3c-11ea-8260-0866505bcea3.png">
+<img width="2629" alt="locuste-web-banner" src="https://user-images.githubusercontent.com/6602774/84285956-5b853500-ab3e-11ea-807d-862e7e9ee1b7.png">
 
 ## Utilisation
 Initialement, ce projet a été développé et a été intégré sur une carte Raspberry Pi 4B+ avec Raspbian dans le cadre d'un prototypage. L'objectif est de pouvoir surveiller, contrôler et, éventuellement, faire fonctionner un ou plusieurs drones par le biais d'un navigateur web / PC externe (sans avoir besoin d'utiliser une manette avec une tablette bien spécifique). 
