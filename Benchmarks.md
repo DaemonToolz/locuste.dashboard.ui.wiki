@@ -16,8 +16,7 @@ C. Python vers AR.SDK (Wifi):
 2. Interpretation de l'ordre (brut) : 003440ms - 14s 
 3. Traitement de l'ordre (Inclu step 2, brut): 003595ms - 14s
 
-Explication des premiers résultats : 
-Section B : 
+Explication des premiers résultats de la section B : 
 * Etape 1 : Récupération et parsage en format JSON, puis enregistrement de l'information dans une file d'instruction dédiée. 
 * Etape 2 : Passage de toutes les étapes de "dispatch" (extraction de la méthode, des paramètres, plus envoi vers le drone)
 
