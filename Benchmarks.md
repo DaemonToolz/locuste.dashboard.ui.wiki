@@ -1,4 +1,4 @@
-# Benchmarks
+# Benchmarks
 ## Résultats observés
 
 Différences de temps remontés
