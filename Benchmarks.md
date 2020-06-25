@@ -12,9 +12,9 @@ B. GO vers PYTHON :
 3. Instruction d'envoi global (Inclu step 2) : 100µs - 1ms
 
 C. Python vers AR.SDK (Wifi):
-1. Enregistrement lors réception (brut) : 000057ms - 000200ms
-2. Interpretation de l'ordre (brut) : 003440ms - 14s 
-3. Traitement de l'ordre (Inclu step 2, brut): 003595ms - 14s
+1. Enregistrement lors réception (brut) : 0.000057s - 000200s
+2. Interpretation de l'ordre (brut) : 0.003440s - 14s (moyenne autour de 0.1s)
+3. Traitement de l'ordre (Inclu step 2, brut): 003595s - 14s
 
 Explication des premiers résultats de la section B : 
 * Etape 1 : Récupération et parsage en format JSON, puis enregistrement de l'information dans une file d'instruction dédiée. 
