@@ -38,7 +38,10 @@ TBD
 TBD
 
 ### Application mobile / tablette 
-voir [Application mobile](https://github.com/DaemonToolz/locuste.dashboard.mobile/wiki)
+Voir [Application mobile](https://github.com/DaemonToolz/locuste.dashboard.mobile/wiki)
+
+### Benchmarks
+Voir [Benchmarks](https://github.com/DaemonToolz/locuste.dashboard.ui/wiki/Benchmarks)
 
 ***
 
