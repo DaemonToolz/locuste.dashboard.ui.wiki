@@ -24,6 +24,7 @@ La première instruction (la plus longue) a été celle de l'atterrissage alors 
 
 Les instructions les plus courtes ont été celles ordres de rotations de caméras et de rotation du drone.
 
-Origine possible : 
 
-AR.SDK n'est pas initialement compatible avec les architectures ARM, et nécessitent une recompilation (flags particuliers dédiés à l'ARMv6/v7 32b). La recompilation de l'AR.SDK engendre des gaps entre le système RPI et le Drone.
+**NOTE :**
+
+AR.SDK n'est pas initialement compatible avec les architectures ARM, et nécessitent une recompilation (flags particuliers dédiés à l'ARMv6/v7 32b). La recompilation de l'AR.SDK engendre, possiblement, des gaps entre le système RPI et le Drone.
