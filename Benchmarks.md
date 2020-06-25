@@ -20,7 +20,7 @@ Explication des premiers résultats de la section B :
 * Etape 1 : Récupération et parsage en format JSON, puis enregistrement de l'information dans une file d'instruction dédiée. 
 * Etape 2 : Passage de toutes les étapes de "dispatch" (extraction de la méthode, des paramètres, plus envoi vers le drone)
 
-La première instruction (la plus longue) a été celle du décollage : 14s.
+La première instruction (la plus longue) a été celle de l'atterrissage alors que le drone était au sol : 14s.
 
 Les instructions les plus courtes ont été celles ordres de rotations de caméras et de rotation du drone.
 
