@@ -21,6 +21,7 @@ Explication des premiers résultats de la section B :
 * Etape 2 : Passage de toutes les étapes de "dispatch" (extraction de la méthode, des paramètres, plus envoi vers le drone)
 
 La première instruction (la plus longue) a été celle de l'atterrissage alors que le drone était au sol : 14s.
+Un timeout de 5s se pose au moment du décollage / atterrissage - le temps que le drone se stabilise.
 
 Les instructions les plus courtes ont été celles ordres de rotations de caméras et de rotation du drone.
 
